@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LinguaFlow | Language Translator</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-language"></i>
+            </div>
+
+            <span>Lingua<span class="logo-highlight">Flow</span></span>
+        </div>
+
+        <nav>
+            <a href="#translator" class="active">Translator</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-status">
+            <span class="status-dot"></span>
+            Free Translator
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-badge">
+                <i class="fa-solid fa-sparkles"></i>
+                YOUR WORLD, YOUR LANGUAGE
+            </div>
+
+            <h1>
+                Words connect us.<br>
+                <span>Language brings us closer.</span>
+            </h1>
+
+            <p>
+                Translate your thoughts into different languages
+                with a simple, fast and intuitive experience.
+            </p>
+        </section>
+
+
+        <section class="translator-section" id="translator">
+
+            <div class="translator-card">
+
+                <div class="translator-heading">
+                    <div>
+                        <h2>Text Translator</h2>
+                        <p>Enter your text and choose your languages.</p>
+                    </div>
+
+                    <div class="secure-label">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Simple & Free
+                    </div>
+                </div>
+
+
+                <div class="language-bar">
+
+                    <div class="language-select">
+                        <label>TRANSLATE FROM</label>
+
+                        <select id="sourceLanguage">
+                            <option value="auto">Detect Language</option>
+                        </select>
+                    </div>
+
+
+                    <button class="swap-btn"
+                            id="swapButton"
+                            title="Swap languages">
+
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                    </button>
+
+
+                    <div class="language-select">
+                        <label>TRANSLATE TO</label>
+
+                        <select id="targetLanguage">
+                            <option value="">Loading languages...</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="translation-panels">
+
+                    <div class="text-panel">
+
+                        <div class="panel-header">
+                            <span>YOUR TEXT</span>
+                            <span class="panel-icon">
+                                <i class="fa-solid fa-pen"></i>
+                            </span>
+                        </div>
+
+                        <textarea
+                            id="inputText"
+                            maxlength="5000"
+                            placeholder="Type or paste your text here..."
+                        ></textarea>
+
+                        <div class="panel-footer">
+
+                            <span id="charCount">0 / 5000</span>
+
+                            <button id="clearButton" class="text-action">
+                                <i class="fa-solid fa-trash-can"></i>
+                                Clear
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="text-panel output-panel">
+
+                        <div class="panel-header">
+                            <span>TRANSLATION</span>
+
+                            <span class="panel-icon output-icon">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </span>
+                        </div>
+
+                        <div
+                            id="outputText"
+                            class="output-text"
+                            aria-live="polite"
+                        >
+                            Your translation will appear here...
+                        </div>
+
+                        <div class="panel-footer">
+
+                            <span id="outputStatus">Ready to translate</span>
+
+                            <button id="copyButton" class="text-action">
+                                <i class="fa-regular fa-copy"></i>
+                                Copy
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="translate-action">
+
+                    <button id="translateButton" class="translate-btn">
+
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                        <span>Translate Now</span>
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div id="message" class="message" role="status"></div>
+
+
+                <div class="quick-examples">
+
+                    <span>TRY EXAMPLES:</span>
+
+                    <button class="example-btn"
+                            data-text="Hello, how are you?">
+                        Greeting
+                    </button>
+
+                    <button class="example-btn"
+                            data-text="Welcome to our world.">
+                        Welcome
+                    </button>
+
+                    <button class="example-btn"
+                            data-text="Knowledge is power.">
+                        Inspiration
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="features-section" id="features">
+
+            <div class="section-heading">
+                <span>WHY LINGUAFLOW?</span>
+                <h2>Translation made simple.</h2>
+                <p>Everything you need for a smooth translation experience.</p>
+            </div>
+
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+                    <div class="feature-icon purple">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+
+                    <h3>Multiple Languages</h3>
+
+                    <p>
+                        Translate between the languages supported
+                        by our translation engine.
+                    </p>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="feature-icon blue">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+
+                    <h3>Simple & Fast</h3>
+
+                    <p>
+                        Get your translations through a
+                        straightforward interface.
+                    </p>
+                </div>
+
+
+                <div class="feature-card">
+                    <div class="feature-icon pink">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+
+                    <h3>Free Technology</h3>
+
+                    <p>
+                        Powered by the open-source
+                        LibreTranslate engine.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+                <span>ABOUT OUR APPLICATION</span>
+
+                <h2>
+                    Breaking barriers,<br>
+                    one word at a time.
+                </h2>
+
+                <p>
+                    LinguaFlow is a language translation application
+                    designed to make communication across languages
+                    easier. It combines a responsive web interface,
+                    a Python Flask backend and the LibreTranslate
+                    open-source translation engine.
+                </p>
+            </div>
+
+            <div class="about-visual">
+                <i class="fa-solid fa-language"></i>
+                <span>HELLO</span>
+                <span>HOLA</span>
+                <span>BONJOUR</span>
+                <span>नमस्ते</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <div class="footer-logo">
+            <i class="fa-solid fa-language"></i>
+            LinguaFlow
+        </div>
+
+        <p>Connecting people through languages.</p>
+
+        <span>© 2026 LinguaFlow. Built with open-source technology.</span>
+    </footer>
+
+
+    <script src="/script.js"></script>
+
+</body>
+</html>
